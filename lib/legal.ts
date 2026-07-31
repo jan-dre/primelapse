@@ -3,7 +3,7 @@ export const LEGAL_PUBLISHER = {
   role: "sole proprietor",
   locality: "Unterägeri",
   country: "Switzerland",
-  email: "support@speedpanels.com",
+  email: "support@primelapse.app",
 } as const;
 
 export const LEGAL_LOCATION = `${LEGAL_PUBLISHER.locality}, ${LEGAL_PUBLISHER.country}`;

@@ -1,8 +1,8 @@
 import { LEGAL_PUBLISHER } from "@/lib/legal";
 
-export function PostalAddress({ className = "text-gray-700" }: { className?: string }) {
+export function PostalAddress() {
   return (
-    <p className={className}>
+    <p>
       {LEGAL_PUBLISHER.name}
       <br />
       {LEGAL_PUBLISHER.locality}
