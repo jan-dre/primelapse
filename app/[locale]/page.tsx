@@ -3,6 +3,7 @@ import { FeatureReveal } from "@/components/FeatureReveal";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { TimelapseShowcase } from "@/components/TimelapseShowcase";
 import { getDictionary, isLocale, localizedPath, type Locale } from "@/lib/i18n";
+import { APP_STORE_URL } from "@/lib/media";
 import { notFound } from "next/navigation";
 
 export default async function Home({
@@ -82,7 +83,9 @@ export default async function Home({
           </p>
 
           <a
-            href="#download"
+            href={APP_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="animate-fade-up inline-block opacity-95 hover:opacity-100 hover:scale-[1.03] transition-all duration-200"
             aria-label={hero.appStoreAria}
           >
@@ -158,7 +161,9 @@ export default async function Home({
             {download.description}
           </p>
           <a
-            href="#"
+            href={APP_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-block opacity-95 hover:opacity-100 hover:scale-[1.03] transition-all duration-200"
             aria-label={download.appStoreAria}
           >
