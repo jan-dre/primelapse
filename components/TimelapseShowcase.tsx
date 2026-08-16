@@ -67,11 +67,11 @@ export function TimelapseShowcase({
         <div className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-[#080c0a] to-transparent sm:h-40" />
 
         <div className="absolute inset-0 z-10 flex flex-col items-center px-5 text-center sm:px-8">
-          <div className="max-w-4xl pt-8 sm:pt-36 md:pt-44">
-            <p className="mb-3 text-sm font-medium uppercase tracking-widest text-accent drop-shadow sm:mb-4">
+          <div className="max-w-4xl pt-3 sm:pt-36 md:pt-44">
+            <p className="mb-1.5 text-[11px] font-medium uppercase tracking-widest text-accent drop-shadow sm:mb-4 sm:text-sm">
               {label}
             </p>
-            <h2 className="text-2xl font-semibold tracking-tight text-white drop-shadow-lg sm:text-3xl md:text-4xl">
+            <h2 className="text-lg font-semibold tracking-tight text-white drop-shadow-lg sm:text-3xl md:text-4xl">
               {title}
             </h2>
           </div>
@@ -81,7 +81,7 @@ export function TimelapseShowcase({
               <button
                 type="button"
                 onClick={play}
-                className="group mt-10 flex flex-col items-center gap-3 sm:mt-20"
+                className="group mt-6 flex flex-col items-center gap-3 sm:mt-20"
                 aria-label={state === "ended" ? replayLabel : playLabel}
               >
                 <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white shadow-2xl backdrop-blur-md transition-all duration-300 group-hover:scale-105 group-hover:bg-white/25 sm:h-20 sm:w-20">
