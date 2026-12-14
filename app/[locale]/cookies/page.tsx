@@ -21,7 +21,6 @@ export default async function CookiesPage({
       <ContentCard>
         <LegalSections
           sections={dict.cookies.sections}
-          replacements={{}}
           locale={locale}
         />
       </ContentCard>

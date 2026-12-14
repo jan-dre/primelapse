@@ -8,10 +8,11 @@ export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
 }
 
+export type LegalBlock = string | string[] | { heading: string; level: 3 | 4 };
+
 export type LegalSection = {
   title: string;
-  paragraphs?: string[];
-  list?: string[];
+  blocks: LegalBlock[];
 };
 
 export type Dictionary = {
@@ -73,27 +74,11 @@ export type Dictionary = {
   privacy: {
     title: string;
     subtitle: string;
-    cookiePolicyLink: string;
-    labels: {
-      controller: string;
-      provider: string;
-      email: string;
-      noCloud: string;
-      exercise: string;
-      appData: string;
-      purchaseData: string;
-      analyticsData: string;
-      supportEmails: string;
-    };
     sections: LegalSection[];
   };
   terms: {
     title: string;
     subtitle: string;
-    labels: {
-      provider: string;
-      email: string;
-    };
     sections: LegalSection[];
   };
 };

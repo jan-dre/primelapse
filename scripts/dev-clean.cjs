@@ -3,7 +3,7 @@ const fs = require("fs");
 const path = require("path");
 
 const root = path.join(__dirname, "..");
-const nextDir = path.join(root, ".next");
+const nextDir = path.join(root, ".next-dev");
 const port = 3000;
 
 function sleep(ms) {
@@ -46,7 +46,7 @@ async function main() {
 
   try {
     fs.rmSync(nextDir, { recursive: true, force: true });
-    console.log("Removed .next cache");
+    console.log("Removed .next-dev cache");
   } catch {
     // fine
   }
